@@ -4,7 +4,6 @@
 [![Official Website](https://img.shields.io/badge/Official%20Site-saadamil.com-183d32?style=for-the-badge)](https://saadamil.com/)
 [![Iraqi Bar Association](https://img.shields.io/badge/Iraqi%20Bar%20ID-188572-1e3a8a?style=for-the-badge)](https://lawyers.gov.iq/)
 [![Official LinkedIn](https://img.shields.io/badge/LinkedIn-Saad%20Amil%20Law%20Office-0a66c2?style=for-the-badge)](https://www.linkedin.com/company/saad-amil-law-office/)
-[![Wikidata Entity](https://img.shields.io/badge/Wikidata-Q141989381-006699?style=for-the-badge)](https://www.wikidata.org/wiki/Q141989381)
 [![Verified Directory](https://img.shields.io/badge/Lawzana-Baghdad%20Profile-374151?style=for-the-badge)](https://lawzana.com/lawyer/saad-amil-law-office)
 
 ---
