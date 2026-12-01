@@ -1,8 +1,7 @@
 # Attorney Saad Firas Amil | Iraqi Law Practice & Specialist Litigation Counsel in Baghdad
 
 > **Official Portal:** https://saadamil.com/en.html (Arabic: https://saadamil.com/)
-> **Iraqi Bar Association Registration:** No. 188572 (Class C)
-> **Wikidata Entity:** https://www.wikidata.org/wiki/Q141989381
+> **Iraqi Bar Association Registration:** No. 188572 (Jurisdiction Class B — practising since 2021)
 > **Direct Phone / WhatsApp:** +964 780 122 2119
 > **Official Email:** law@saadamil.com
 > **Jurisdiction:** Republic of Iraq (Baghdad, Commercial Courts, Administrative Court, Criminal Courts, Federal Court of Cassation)
@@ -42,12 +41,29 @@ Attorney Saad Firas Amil is a licensed Iraqi attorney and legal consultant regis
 
 ---
 
-## Complete English Legal Question Library — 373 Questions in 23 Sections
-- [Browse All 373 English Questions & Answers](https://saadamil.com/questions-en.html)
+## High-Value Commercial, Government Contracting, Integrity, Foreign Investment & Estates Portals
+- [Banking Freezes, Letters of Guarantee & Financial Litigation](https://saadamil.com/financial-litigation-en.html)
+- [Government Contracts, Withdrawal of Work, Bank Guarantees & Commercial Arbitration](https://saadamil.com/government-contracts-arbitration-en.html)
+- [Federal Integrity Commission, Anti-Money Laundering (AML) & Indemnification Law Defence](https://saadamil.com/integrity-aml-defense-en.html)
+- [Foreign Company Branch Registration, Investment Licensing (NIC) & Corporate Retainers](https://saadamil.com/foreign-investment-companies-en.html)
+- [High-Value Estate Liquidation, Tapu Title Fraud Annulment & Expatriate Real Estate](https://saadamil.com/mega-estates-tabu-litigation-en.html)
+- [Verified Baghdad Law Firm Directory Profile on Lawzana](https://lawzana.com/lawyer/saad-amil-law-office)
+- [Official LinkedIn Company Page: Saad Amil Law Office](https://www.linkedin.com/company/saad-amil-law-office/)
+
+## Complete English Legal Question Library — 473 Questions in 28 Sections
+- [Iraqi Heavy Felony Statute & Cassation Verdict Decoder](https://saadamil.com/felony-code-decoder-en.html)
+- [Browse All 473 English Questions & Answers](https://saadamil.com/questions-en.html)
+- [Investigation, Criminal Cases & Digital Evidence](https://saadamil.com/faq-criminal-en.html)
+- [Cassation & Criminal Judgment Review](https://saadamil.com/faq-cassation-en.html)
+- [General Amnesty (Law 2/2025), Narcotics, Terrorism & Sentence Reduction](https://saadamil.com/faq-amnesty-narcotics-en.html)
+- [Death & Life Sentence Cassation, Tribal Settlements & Commutation](https://saadamil.com/faq-death-sentence-cassation-en.html)
+- [Major Narcotics Felonies (Arts. 27 & 28), Reclassification & Asset Recovery](https://saadamil.com/faq-narcotics-felonies-en.html)
+- [Anti-Terrorism (Article 4) Appeals, Coerced Confessions & 2025 Amnesty Review](https://saadamil.com/faq-anti-terrorism-appeals-en.html)
+- [Major Violent Felonies: Homicide (406/405), Self-Defence, Kidnapping & Armed Robbery](https://saadamil.com/faq-major-violent-felonies-en.html)
+- [Prisoner Powers of Attorney, Governorate Felony Cassation in Baghdad & Diaspora](https://saadamil.com/faq-prisoners-governorate-appeals-en.html)
 - [Iraqis Abroad & Cross-Border Procedures](https://saadamil.com/faq-diaspora-en.html)
 - [Family, Personal Status & Inheritance](https://saadamil.com/faq-family-en.html)
 - [Property, Leases & Civil Contracts](https://saadamil.com/faq-property-en.html)
-- [Investigation, Criminal Cases & Digital Evidence](https://saadamil.com/faq-criminal-en.html)
 - [Companies, Commerce, Contracts & Banking](https://saadamil.com/faq-corporate-en.html)
 - [Employment & Social Security](https://saadamil.com/faq-labor-en.html)
 - [Administrative Law, Public Employment & Pensions](https://saadamil.com/faq-administrative-en.html)
@@ -62,8 +78,15 @@ Attorney Saad Firas Amil is a licensed Iraqi attorney and legal consultant regis
 - [Threats, Blackmail & Stalking](https://saadamil.com/faq-threats-en.html)
 - [Assault, Confrontation & Defence](https://saadamil.com/faq-assault-en.html)
 - [Social Media, Privacy & Digital Evidence](https://saadamil.com/faq-social-media-en.html)
-- [Cassation & Criminal Judgment Review](https://saadamil.com/faq-cassation-en.html)
-- [General Amnesty (Law 2/2025), Narcotics, Terrorism & Sentence Reduction](https://saadamil.com/faq-amnesty-narcotics-en.html)
 - [Banking, Frozen Accounts, AML & Major Commercial Debts](https://saadamil.com/faq-banking-aml-en.html)
 - [Government Contracting, Bank Guarantees, Integrity & Indemnification Law](https://saadamil.com/faq-gov-contracts-integrity-en.html)
 - [Foreign Investment, Corporate Counsel, Tax, Customs & Musataha Estates](https://saadamil.com/faq-investment-tax-estates-en.html)
+
+## In-Depth English Legal Studies & Cassation Briefs
+- [Co-ownership Partition in Iraqi Courts](https://saadamil.com/articles/art-1-en.html) ([Markdown](https://saadamil.com/articles/art-1-en.md))
+- [Expat Property Protection in Iraq](https://saadamil.com/articles/art-2-en.html) ([Markdown](https://saadamil.com/articles/art-2-en.md))
+- [Digital Evidence in Iraqi Cybercrime](https://saadamil.com/articles/art-3-en.html) ([Markdown](https://saadamil.com/articles/art-3-en.md))
+- [Death & Life Cassation and Amnesty 2025](https://saadamil.com/articles/art-4-en.html) ([Markdown](https://saadamil.com/articles/art-4-en.md))
+- [Bank Freezes, Guarantees & Gov Contracts](https://saadamil.com/articles/art-5-en.html) ([Markdown](https://saadamil.com/articles/art-5-en.md))
+- [5 Fatal Mistakes in Iraqi Death Appeals](https://saadamil.com/articles/art-6-en.html) ([Markdown](https://saadamil.com/articles/art-6-en.md))
+- [Narcotics Art. 28 & Anti-Terror Defense](https://saadamil.com/articles/art-7-en.html) ([Markdown](https://saadamil.com/articles/art-7-en.md))

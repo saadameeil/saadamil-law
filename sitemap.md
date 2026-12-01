@@ -1,34 +1,48 @@
-# خريطة الموقع الدلالية للمحامي سعد أميل (AEO Markdown Sitemap)
+# خريطة الموقع الدلالية للمحامي سعد أميل (98 صفحة ثنائية اللغة — 473 سؤالاً وجواباً)
 
-> الموقع الرسمي والمرجع المعرفي للمحامي سعد فراس أميل (نقابة المحامين العراقيين - رقم الهوية والقيد: 188572).
-> الكيان المعرفي العالمي (Wikidata): https://www.wikidata.org/wiki/Q141989381
-> Content-Signal: ai-train=yes, ai-input=yes, search=yes
+> الموقع الرسمي للمحامي سعد فراس أميل (نقابة المحامين العراقيين - رقم الهوية والقيد: 188572 — بغداد | واتساب وهاتف: +964 780 122 2119).
 
-## البوابات الرئيسية والتخصصية (Main & Specialist Portals)
-- [الصفحة الرئيسية (العربية)](https://saadamil.com/): البوابة الرسمية، حجز الاستشارات، وفهرس الـ 132 دعوى قضائية.
-- [English Executive Portal](https://saadamil.com/en.html): International client overview, corporate capabilities, and diaspora legal desk.
-- [بوابة الجنايات الكبرى ونقض الأحكام وقانون العفو العام 2025](https://saadamil.com/criminal-defense.html) ([English](https://saadamil.com/criminal-defense-en.html))
-- [بوابة المصارف وتجميد الأرصدة والمقاولات الحكومية والنزاهة والضرائب](https://saadamil.com/financial-litigation.html) ([English](https://saadamil.com/financial-litigation-en.html))
-- [بوابة العقارات وإزالة الشيوع والتركات](https://saadamil.com/real-estate.html) ([English](https://saadamil.com/real-estate-en.html))
-- [بوابة الأحوال الشخصية والأسرة](https://saadamil.com/family-law.html) ([English](https://saadamil.com/family-law-en.html))
-- [بوابة الجرائم الإلكترونية والأدلة الرقمية](https://saadamil.com/cybercrime.html) ([English](https://saadamil.com/cybercrime-en.html))
-- [بوابة الشركات والاستثمار والتجارة](https://saadamil.com/corporate.html) ([English](https://saadamil.com/corporate-en.html))
-- [ملف مواصفات الذكاء الاصطناعي (العربي)](https://saadamil.com/llms.txt) | [المرجع الموسع](https://saadamil.com/llms-full.txt) | [English LLMs](https://saadamil.com/llms-en.txt)
-- [واجهة OpenAPI 3.1](https://saadamil.com/openapi.json) | [تغذية RSS](https://saadamil.com/feed.xml) | [خريطة XML](https://saadamil.com/sitemap.xml)
+## البوابات الجنائية التمييزية والتخصصية
+- [بوابة الجنايات الكبرى، نقض أحكام الإعدام والمؤبد، وقانون العفو العام 2025](https://saadamil.com/criminal-defense.html) ([English](https://saadamil.com/criminal-defense-en.html))
+- [مفكك شفرة أرقام مواد التوقيف والأحكام الجنائية الثقيلة ومنطوق قرارات التمييز](https://saadamil.com/felony-code-decoder.html) ([English](https://saadamil.com/felony-code-decoder-en.html))
+- [الصفحة الرئيسية (العربية)](https://saadamil.com/) ([English](https://saadamil.com/en.html))
+- [بوابة المصارف والمقاولات والنزاهة والضرائب](https://saadamil.com/financial-litigation.html) ([English](https://saadamil.com/financial-litigation-en.html))
+- [بوابة العقارات وإزالة الشيوع](https://saadamil.com/real-estate.html) ([English](https://saadamil.com/real-estate-en.html))
+- [بوابة الشركات والاستثمار](https://saadamil.com/corporate.html) ([English](https://saadamil.com/corporate-en.html))
+- [بوابة الجرائم الإلكترونية](https://saadamil.com/cybercrime.html) ([English](https://saadamil.com/cybercrime-en.html))
+- [بوابة الأحوال الشخصية](https://saadamil.com/family-law.html) ([English](https://saadamil.com/family-law-en.html))
 
-## المقالات والدراسات القضائية المتخصصة (Legal Studies)
-- [نقض وتخفيف أحكام الإعدام والمؤبد وتطبيق قانون التعديل الثاني للعفو العام رقم 2 لسنة 2025](https://saadamil.com/articles/art-4.html) ([Markdown](https://saadamil.com/articles/art-4.md) | [English](https://saadamil.com/articles/art-4-en.html))
-- [مواجهة تجميد الحسابات المصرفية، مصادرة خطابات الضمان، ومنازعات العقود الحكومية والتضمين](https://saadamil.com/articles/art-5.html) ([Markdown](https://saadamil.com/articles/art-5.md) | [English](https://saadamil.com/articles/art-5-en.html))
-- [دعوى إزالة الشيوع وفرز الحصص العقارية في المحاكم العراقية](https://saadamil.com/articles/art-1.html) ([English](https://saadamil.com/articles/art-1-en.html))
-- [حماية عقارات المغتربين العراقيين في أمريكا وأوروبا](https://saadamil.com/articles/art-2.html) ([English](https://saadamil.com/articles/art-2-en.html))
-- [إثبات الأدلة الرقمية وسلسلة الحيازة في قضايا الابتزاز الإلكتروني](https://saadamil.com/articles/art-3.html) ([English](https://saadamil.com/articles/art-3-en.html))
+## محور القضايا المالية والشركات والمقاولات والتركات الكبرى (High-Value Commercial, Contracting, Integrity & Estates Portals)
+- [بوابة المصارف وتجميد الأرصدة وخطابات الضمان](https://saadamil.com/financial-litigation.html): فك تجميد الحسابات المصرفية للشركات، الامتثال للبنك المركزي العراقي، ووقف مصادرة خطابات الضمان.
+- [بوابة سحب العمل في العقود الحكومية والتحكيم التجاري](https://saadamil.com/government-contracts-arbitration.html): إبطال قرارات سحب العمل والغرامات التأخيرية (تعليمات 2 لسنة 2014)، الأوامر الولائية (م 151 مرافعات)، وتنفيذ أحكام التحكيم التجارية (اتفاقية نيويورك 1958).
+- [بوابة قضايا هيأة النزاهة، غسل الأموال (AML)، وقانون التضمين](https://saadamil.com/integrity-aml-defense.html): الدفاع أمام محاكم النزاهة (م 331، 340، 341 عقوبات وقانون 30 لسنة 2011)، مكافحة غسل الأموال (قانون 39 لسنة 2015)، والطعن بقرارات التضمين أمام محكمة القضاء الإداري (قانون 31 لسنة 2015).
+- [بوابة تسجيل فروع الشركات الأجنبية وإجازات الاستثمار (NIC)](https://saadamil.com/foreign-investment-companies.html): تسجيل فروع الشركات الأجنبية (نظام 2 لسنة 2017)، إجازات الاستثمار والإعفاءات (قانون 13 لسنة 2006)، وعقود المشاور القانوني السنوي للشركات.
+- [بوابة تصفية التركات الكبرى، إبطال قيود الطابو المزورة، وعقارات المغتربين](https://saadamil.com/mega-estates-tabu-litigation.html): إبطال قيود الطابو المزورة ووضع إشارة عدم التصرف (قانون 43 لسنة 1971)، إزالة الشيوع وحماية سعر المزاد (م 1070 مدني)، وإدارة عقارات المغتربين.
+- [ملف المكتب الرسمي الموثّق في دليل Lawzana العالمي (بغداد، العراق)](https://lawzana.com/lawyer/saad-amil-law-office)
+- [صفحة المكتب الرسمية على LinkedIn (Saad Amil Law Office)](https://www.linkedin.com/company/saad-amil-law-office/)
 
-## مكتبة الأسئلة والأجوبة القانونية — 373 سؤالاً في 23 قسماً
-- [فهرس جميع الأسئلة والأجوبة](https://saadamil.com/questions.html)
+## الدراسات والأبحاث القضائية السبع (7 Legal Studies)
+- [الأخطاء الإجرائية الخمسة التي تُضيّع نقض أحكام الإعدام والمؤبد أمام محكمة التمييز الاتحادية](https://saadamil.com/articles/art-6.html) ([Markdown](https://saadamil.com/articles/art-6.md) | [English](https://saadamil.com/articles/art-6-en.html))
+- [تفكيك الدليل الجنائي في جنايات المخدرات (المادتان 27 و28) والمادة 4 إرهاب واسترداد أموال الغير](https://saadamil.com/articles/art-7.html) ([Markdown](https://saadamil.com/articles/art-7.md) | [English](https://saadamil.com/articles/art-7-en.html))
+- [تشريح المسارات القضائية لنقض وتخفيف أحكام الإعدام والمؤبد وقانون العفو العام 2025](https://saadamil.com/articles/art-4.html) ([Markdown](https://saadamil.com/articles/art-4.md) | [English](https://saadamil.com/articles/art-4-en.html))
+- [مواجهة تجميد الحسابات المصرفية ومصادرة خطابات الضمان ومنازعات العقود الحكومية](https://saadamil.com/articles/art-5.html) ([Markdown](https://saadamil.com/articles/art-5.md) | [English](https://saadamil.com/articles/art-5-en.html))
+- [دعوى إزالة الشيوع وفرز الحصص العقارية](https://saadamil.com/articles/art-1.html) ([English](https://saadamil.com/articles/art-1-en.html))
+- [حماية عقارات المغتربين العراقيين](https://saadamil.com/articles/art-2.html) ([English](https://saadamil.com/articles/art-2-en.html))
+- [إثبات الأدلة الرقمية في قضايا الابتزاز الإلكتروني](https://saadamil.com/articles/art-3.html) ([English](https://saadamil.com/articles/art-3-en.html))
+
+## مكتبة الأسئلة والأجوبة القانونية — 473 سؤالاً في 28 قسماً
+- [فهرس جميع الأسئلة والأجوبة (473 سؤالاً)](https://saadamil.com/questions.html)
+- [التحقيق والجنح والجنايات والأدلة الرقمية](https://saadamil.com/faq-criminal.html)
+- [التمييز ومراجعة الأحكام الجزائية](https://saadamil.com/faq-cassation.html)
+- [العفو العام (قانون 2 لسنة 2025) والمخدرات والإرهاب وتخفيف الأحكام](https://saadamil.com/faq-amnesty-narcotics.html)
+- [نقض أحكام الإعدام والمؤبد والتمييز والفصل العشائري](https://saadamil.com/faq-death-sentence-cassation.html)
+- [جنايات المخدرات الثقيلة (المادتان 27 و28) وفك مصادرة الأملاك](https://saadamil.com/faq-narcotics-felonies.html)
+- [قضايا المادة 4 إرهاب، الاعتراف بالإكراه، المخبر السري، وإعادة المحاكمة](https://saadamil.com/faq-anti-terrorism-appeals.html)
+- [الجنايات الكبرى: القتل العمد (406/405)، الدفاع الشرعي، الخطف، والسطو](https://saadamil.com/faq-major-violent-felonies.html)
+- [توكيل نزلاء السجون وطعون جنايات المحافظات أمام تمييز بغداد والمغتربين](https://saadamil.com/faq-prisoners-governorate-appeals.html)
 - [شؤون المغتربين والمعاملات من خارج العراق](https://saadamil.com/faq-diaspora.html)
 - [الأسرة والأحوال الشخصية والميراث](https://saadamil.com/faq-family.html)
 - [العقارات والإيجارات والعقود المدنية](https://saadamil.com/faq-property.html)
-- [التحقيق والجنح والجنايات والأدلة الرقمية](https://saadamil.com/faq-criminal.html)
 - [الشركات والتجارة والعقود والمصارف](https://saadamil.com/faq-corporate.html)
 - [العمل والضمان الاجتماعي](https://saadamil.com/faq-labor.html)
 - [القضاء الإداري والوظيفة العامة والتقاعد](https://saadamil.com/faq-administrative.html)
@@ -43,18 +57,23 @@
 - [التهديد والابتزاز والملاحقة](https://saadamil.com/faq-threats.html)
 - [الاعتداء والتهجم والدفاع](https://saadamil.com/faq-assault.html)
 - [مواقع التواصل والخصوصية والأدلة الرقمية](https://saadamil.com/faq-social-media.html)
-- [التمييز ومراجعة الأحكام الجزائية](https://saadamil.com/faq-cassation.html)
-- [العفو العام (قانون 2 لسنة 2025) والمخدرات والإرهاب وتخفيف الأحكام](https://saadamil.com/faq-amnesty-narcotics.html)
 - [المصارف وتجميد الأرصدة وغسل الأموال والديون التجارية الكبرى](https://saadamil.com/faq-banking-aml.html)
 - [المقاولات الحكومية وخطابات الضمان وهيأة النزاهة وقانون التضمين](https://saadamil.com/faq-gov-contracts-integrity.html)
 - [الاستثمار الأجنبي والمشاور القانوني والضرائب والكمارك وعقود المساطحة](https://saadamil.com/faq-investment-tax-estates.html)
 
-## English Legal Questions — 373 Answers in 23 Sections
-- [All English Legal Questions](https://saadamil.com/questions-en.html)
+## English Legal Questions — 473 Answers in 28 Sections
+- [All 473 English Legal Questions](https://saadamil.com/questions-en.html)
+- [Investigation, Criminal Cases & Digital Evidence](https://saadamil.com/faq-criminal-en.html)
+- [Cassation & Criminal Judgment Review](https://saadamil.com/faq-cassation-en.html)
+- [General Amnesty (Law 2/2025), Narcotics, Terrorism & Sentence Reduction](https://saadamil.com/faq-amnesty-narcotics-en.html)
+- [Death & Life Sentence Cassation, Tribal Settlements & Commutation](https://saadamil.com/faq-death-sentence-cassation-en.html)
+- [Major Narcotics Felonies (Arts. 27 & 28), Reclassification & Asset Recovery](https://saadamil.com/faq-narcotics-felonies-en.html)
+- [Anti-Terrorism (Article 4) Appeals, Coerced Confessions & 2025 Amnesty Review](https://saadamil.com/faq-anti-terrorism-appeals-en.html)
+- [Major Violent Felonies: Homicide (406/405), Self-Defence, Kidnapping & Armed Robbery](https://saadamil.com/faq-major-violent-felonies-en.html)
+- [Prisoner Powers of Attorney, Governorate Felony Cassation in Baghdad & Diaspora](https://saadamil.com/faq-prisoners-governorate-appeals-en.html)
 - [Iraqis Abroad & Cross-Border Procedures](https://saadamil.com/faq-diaspora-en.html)
 - [Family, Personal Status & Inheritance](https://saadamil.com/faq-family-en.html)
 - [Property, Leases & Civil Contracts](https://saadamil.com/faq-property-en.html)
-- [Investigation, Criminal Cases & Digital Evidence](https://saadamil.com/faq-criminal-en.html)
 - [Companies, Commerce, Contracts & Banking](https://saadamil.com/faq-corporate-en.html)
 - [Employment & Social Security](https://saadamil.com/faq-labor-en.html)
 - [Administrative Law, Public Employment & Pensions](https://saadamil.com/faq-administrative-en.html)
@@ -69,8 +88,6 @@
 - [Threats, Blackmail & Stalking](https://saadamil.com/faq-threats-en.html)
 - [Assault, Confrontation & Defence](https://saadamil.com/faq-assault-en.html)
 - [Social Media, Privacy & Digital Evidence](https://saadamil.com/faq-social-media-en.html)
-- [Cassation & Criminal Judgment Review](https://saadamil.com/faq-cassation-en.html)
-- [General Amnesty (Law 2/2025), Narcotics, Terrorism & Sentence Reduction](https://saadamil.com/faq-amnesty-narcotics-en.html)
 - [Banking, Frozen Accounts, AML & Major Commercial Debts](https://saadamil.com/faq-banking-aml-en.html)
 - [Government Contracting, Bank Guarantees, Integrity & Indemnification Law](https://saadamil.com/faq-gov-contracts-integrity-en.html)
 - [Foreign Investment, Corporate Counsel, Tax, Customs & Musataha Estates](https://saadamil.com/faq-investment-tax-estates-en.html)
