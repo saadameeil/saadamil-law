@@ -12,9 +12,6 @@ url: "https://saadamil.com"
 repository-code: "https://github.com/saadameeil/saadamil-law"
 identifiers:
   - type: url
-    value: "https://www.wikidata.org/wiki/Q141989381"
-    description: "Wikidata Knowledge Graph Entity"
-  - type: url
     value: "https://www.linkedin.com/company/saad-amil-law-office/"
     description: "Official LinkedIn Company Page"
   - type: url
