@@ -171,15 +171,15 @@ foreach ($existing as $rec) {
 $SERVER_PLANS = [
     'iraq' => [
         'name' => 'استشارة قانونية ودراسة ملف',
-        'fee' => 75000,
+        'fee' => null,
         'currency' => 'IQD',
-        'formatted' => '75,000 د.ع'
+        'formatted' => 'تُحدَّد بالاتفاق قبل السداد'
     ],
     'international' => [
-        'name' => 'استشارة قانونية ودراسة ملف للمغتربين',
-        'fee' => 100,
+        'name' => 'استشارة قانونية ودراسة ملف للمغتربين والشركات بالخارج',
+        'fee' => null,
         'currency' => 'USD',
-        'formatted' => '$100 USD'
+        'formatted' => 'تُحدَّد بالاتفاق قبل السداد'
     ]
 ];
 

@@ -43,9 +43,9 @@ let generatedDocketId = 'IQ-SA-' + Math.floor(10000 + Math.random() * 90000);
 // Active consultation plan & currency state
 let currentPlan = {
   name: 'استشارة قانونية ودراسة ملف',
-  fee: 75000,
+  fee: null,
   currency: 'IQD',
-  formattedFee: '75,000 د.ع',
+  formattedFee: 'تُحدَّد بالاتفاق قبل السداد',
   paymentMethod: 'qi_super'
 };
 
@@ -156,7 +156,7 @@ function showStep2() {
 
   if (docStatusDesc) {
     if (currentPlan.currency === 'USD') {
-      docStatusDesc.textContent = 'تُباشر دراسة الملف وتدقيق المستندات والخيارات الأصولية والاتصال المباشر بالموكل فور مراجعة أتعاب الاستشارة الدولية المعتمدة ($100 USD).';
+      docStatusDesc.textContent = 'تُباشر دراسة الملف وتدقيق المستندات والخيارات الأصولية والاتصال المباشر بالموكل فور مراجعة الاتفاق المسبق على الأتعاب ومراجعة وتأكيد السداد.';
     } else {
       docStatusDesc.textContent = 'تُباشر دراسة الملف وتدقيق المستندات والخيارات القانونية والاتصال الهاتفي بالموكل فور مراجعة وتأكيد أتعاب الاستشارة المعتمدة (٧٥٬٠٠٠ د.ع).';
     }
@@ -205,17 +205,17 @@ document.querySelectorAll('[data-plan]').forEach(button => {
     if (isDiaspora) {
       currentPlan = {
         name: 'استشارة قانونية ودراسة ملف للمغتربين',
-        fee: 100,
+        fee: null,
         currency: 'USD',
-        formattedFee: '$100 USD',
+        formattedFee: 'تُحدَّد بالاتفاق قبل السداد',
         paymentMethod: 'usd_chase'
       };
     } else {
       currentPlan = {
         name: 'استشارة قانونية ودراسة ملف',
-        fee: 75000,
+        fee: null,
         currency: 'IQD',
-        formattedFee: '75,000 د.ع',
+        formattedFee: 'تُحدَّد بالاتفاق قبل السداد',
         paymentMethod: 'qi_super'
       };
     }
@@ -443,9 +443,9 @@ if (briefForm) {
 
       currentPlan = {
         name: 'استشارة قانونية ودراسة ملف',
-        fee: 75000,
+        fee: null,
         currency: 'IQD',
-        formattedFee: '75,000 د.ع',
+        formattedFee: 'تُحدَّد بالاتفاق قبل السداد',
         paymentMethod: 'qi_super'
       };
 
@@ -462,14 +462,14 @@ if (briefForm) {
 
       currentPlan = {
         name: 'استشارة قانونية ودراسة ملف للمغتربين',
-        fee: 100,
+        fee: null,
         currency: 'USD',
-        formattedFee: '$100 USD',
+        formattedFee: 'تُحدَّد بالاتفاق قبل السداد',
         paymentMethod: 'usd_chase'
       };
 
       if (docStatusDesc) {
-        docStatusDesc.textContent = 'تُباشر دراسة الملف وتدقيق المستندات والخيارات الأصولية والاتصال المباشر بالموكل فور مراجعة أتعاب الاستشارة الدولية المعتمدة ($100 USD).';
+        docStatusDesc.textContent = 'تُباشر دراسة الملف وتدقيق المستندات والخيارات الأصولية والاتصال المباشر بالموكل فور مراجعة الاتفاق المسبق على الأتعاب ومراجعة وتأكيد السداد.';
       }
       updateReceiptLock(receiptValid);
     }

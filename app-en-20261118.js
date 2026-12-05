@@ -1,7 +1,7 @@
 /**
  * saadamil.com - Official Client Application Script (v3.3 Master Production Release)
  * Master Client Journey, Atomic Plan Synchronization, Legal Integrity & Search Engine
- * Attorney Saad Firas Amil (Iraqi Bar Association ID: 188572 - Category C)
+ * Attorney Saad Firas Amil (Iraqi Bar Association ID: 188572 - Jurisdiction Class B)
  */
 
 'use strict';

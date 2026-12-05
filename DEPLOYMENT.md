@@ -1,7 +1,7 @@
 # Source synchronisation and deployment boundaries
 
-The public source snapshot was captured from https://saadamil.com/ on 2026-11-26.
-It contains 74 public HTML pages: 37 Arabic and 37 English, with 373 FAQ answers per language.
+The public source snapshot is synced with https://saadamil.com/ (latest baseline: 2026-12-02).
+It contains 98 canonical public HTML pages: 49 Arabic and 49 English, with 473 FAQ answers per language.
 
 ## Runtime state stays on Hostinger
 
