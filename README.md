@@ -1,5 +1,5 @@
 # المحامي سعد فراس أميل — الدليل القضائي العراقي الشامل
-### Saad Amil Law Office | Baghdad Criminal Defense, Integrity/AML, Estates & Iraqi Diaspora Representation
+### Saad Amil Law Office | Estates, Civil Litigation, Appeals, Cybercrime & Medical Law (Baghdad, Iraq)
 
 [![Official Website](https://img.shields.io/badge/Official%20Site-saadamil.com-183d32?style=for-the-badge)](https://saadamil.com/)
 [![Iraqi Bar Association](https://img.shields.io/badge/Iraqi%20Bar%20ID-188572-1e3a8a?style=for-the-badge)](https://lawyers.gov.iq/)
@@ -11,32 +11,33 @@
 ## الهوية المهنية وبيانات التواصل الرسمية | Official Practice Identity
 
 - **الاسم الكامل / Attorney:** المحامي سعد فراس أميل (`Saad Firas Amil`)
-- **القيد المهني / Bar Registration:** نقابة المحامين العراقيين (`Iraqi Bar Association`) — رقم الهوية النقابية `188572` — الصلاحية `ب` (يباشر مباشرةً التحقيق والجنح والبداءة المحدودة والأحوال الشخصية والشركات والعقود والتنفيذ؛ فيما تُباشر محاكم الجنايات والبداءة غير المحدودة وإيداع الطعون أمام محكمة التمييز الاتحادية بالتعاون والاشتراك الرسمي مع محامٍ من أصحاب الصلاحية المطلقة `ج` وفق المادة `20` من قانون المحاماة رقم `173` لسنة `1965`)
-- **المقر ونطاق المتابعة:** بغداد، العراق (ومتابعة الطعون التمييزية الصادرة من محاكم المحافظات أمام محكمة التمييز الاتحادية ببغداد بالاشتراك الرسمي مع صلاحية `ج`)
+- **القيد المهني / Bar Registration:** نقابة المحامين العراقيين (`Iraqi Bar Association`) — رقم الهوية النقابية `188572` — الصلاحية `ب` (ممارس منذ 2021)
+- **نطاق الصلاحية القانونية (م `20/1/ب` محاماة `173/1965`):** يباشر المحامي مباشرةً التحقيق والكفالات والجنح ودعاوى البداءة المحدودة (حتى مليون دينار وفق م `31` مرافعات المعدلة بالقانون `10/2016`، الوقائع `4404`) وإزالة الشيوع وتخلية المأجور والأحوال الشخصية واللجان والمخاطبات الرسمية والعقود والتنفيذ **واستعمال طرق الطعن في الدعاوى الداخلة ضمن صلاحيته**؛ فيما تُباشر دعاوى البداءة غير المحدودة (فوق مليون دينار) والجنايات وإيداع طعونها أمام محكمة التمييز الاتحادية بالتعاون والاشتراك الرسمي مع محامٍ من أصحاب الصلاحية (`ج`).
 - **الموقع الرسمي:** https://saadamil.com/ | [English Portal](https://saadamil.com/en.html)
-- **واتساب ومباشر:** `+964 780 122 2119` (`07801222119`)
-- **البريد الرسمي:** `law@saadamil.com`
-- **ملاحظة مهنية:** تُحدَّد الأتعاب ونطاق التمثيل القانوني بالاتفاق المكتوب بعد دراسة أوراق الدعوى.
+- **واتساب ومباشر:** `+964 780 122 2119` (`07801222119`) | **البريد الرسمي:** `law@saadamil.com`
+- **ملاحظة مهنية:** تُحدَّد الأتعاب ونطاق التمثيل بالاتفاق التحريري بعد مراجعة المستندات (وسائل الدفع داخل العراق: الكاش، سوبر كي، أو الماستر كارد فقط).
 
 ---
 
-## البوابات التخصصية والأدلة القضائية | Core Legal Guides & Portals
+## البوابات التخصصية المعتمدة | Core Practice Portals
 
-### 1. القضايا الجنائية الكبرى والطعون التمييزية والعفو العام
-- [الجنايات الكبرى، نقض أحكام الإعدام والمؤبد، والعفو العام 2025](https://saadamil.com/criminal-defense.html) | [English](https://saadamil.com/criminal-defense-en.html)
-- [أسئلة المادة 4 إرهاب، إبطال الاعتراف بالإكراه، وإعادة المحاكمة](https://saadamil.com/faq-anti-terrorism-appeals.html) | [English](https://saadamil.com/faq-anti-terrorism-appeals-en.html)
-- [توكيل نزلاء السجون (الحوت، التاجي، التسفيرات) وطعون المحافظات ببغداد](https://saadamil.com/faq-prisoners-governorate-appeals.html) | [English](https://saadamil.com/faq-prisoners-governorate-appeals-en.html)
-- [جنايات المخدرات (م 27 و28 و32) واسترداد السيارات المصادرة](https://saadamil.com/faq-narcotics-felonies.html) | [English](https://saadamil.com/faq-narcotics-felonies-en.html)
-
-### 2. هيأة النزاهة، غسل الأموال، والمصارف
-- [قضايا هيأة النزاهة (م 340 و341 عقوبات)، غسل الأموال (قانون 39/2015)، وقانون التضمين (31/2015)](https://saadamil.com/integrity-aml-defense.html) | [English](https://saadamil.com/integrity-aml-defense-en.html)
-- [المصارف ورفع تجميد الأرصدة والتقاضي المالي](https://saadamil.com/financial-litigation.html) | [English](https://saadamil.com/financial-litigation-en.html)
-
-### 3. العقارات والتركات والجرائم الإلكترونية والأسرة
+### 1. التركات العقارية الكبرى، الطابو، والمغتربين
 - [تصفية التركات الكبرى، إبطال قيود الطابو المزورة، وإزالة الشيوع](https://saadamil.com/mega-estates-tabu-litigation.html) | [English](https://saadamil.com/mega-estates-tabu-litigation-en.html)
-- [العقارات وإزالة الشيوع ببغداد](https://saadamil.com/real-estate.html) | [English](https://saadamil.com/real-estate-en.html)
-- [الجرائم الإلكترونية وإثبات الدليل الرقمي](https://saadamil.com/cybercrime.html) | [English](https://saadamil.com/cybercrime-en.html)
-- [الأحوال الشخصية وشؤون المغتربين العراقيين](https://saadamil.com/family-law.html) | [English](https://saadamil.com/family-law-en.html)
+- [العقارات وإزالة الشيوع والتمليك (قرار 1198)](https://saadamil.com/real-estate.html) | [English](https://saadamil.com/real-estate-en.html)
+
+### 2. محاكم البداءة، المخاطبات الرسمية، العقود، التعويضات وتحصيل الديون
+- [بوابة البداءة والمخاطبات الرسمية وتحصيل الديون](https://saadamil.com/civil-litigation.html) | [English](https://saadamil.com/civil-litigation-en.html)
+- [الاستئناف والتمييز المدني والعقاري (بغداد والمحافظات)](https://saadamil.com/civil-appeals-cassation.html) | [English](https://saadamil.com/civil-appeals-cassation-en.html)
+
+### 3. الابتزاز الإلكتروني، القطاع الطبي والتجميلي، والمصارف
+- [الجرائم الإلكترونية والابتزاز الرقمي وتوثيق الأدلة (Gold Stone)](https://saadamil.com/cybercrime.html) | [English](https://saadamil.com/cybercrime-en.html)
+- [المستشفيات الأهلية، مراكز التجميل، حماية الأطباء والأخطاء الطبية](https://saadamil.com/medical-cosmetic-law.html) | [English](https://saadamil.com/medical-cosmetic-law-en.html) | [الأسئلة الطبية](https://saadamil.com/faq-medical-law.html)
+- [المصارف ورفع تجميد الأرصدة والمقاولات الحكومية والنزاهة](https://saadamil.com/financial-litigation.html) | [English](https://saadamil.com/financial-litigation-en.html)
+- [المقاولات والبناء والتشطيبات والكشف المستعجل](https://saadamil.com/small-contractors-baghdad.html) | [English](https://saadamil.com/small-contractors-baghdad-en.html)
+
+### 4. الشركات (تنسيق شريكة متخصصة) والأحوال الشخصية
+- [تأسيس الشركات وفروع الأجانب (مسار تنسيق وإحالة، سقف م 36 محاماة)](https://saadamil.com/corporate.html) | [English](https://saadamil.com/corporate-en.html)
+- [الأحوال الشخصية وقضايا الأسرة والقسامات الشرعية](https://saadamil.com/family-law.html) | [English](https://saadamil.com/family-law-en.html)
 
 ---
 
@@ -48,5 +49,5 @@
 
 ---
 
-## ملفات القراءة الآلية لمحركات البحث والذكاء الاصطناعي
-- [`llms.txt`](https://saadamil.com/llms.txt) | [`llms-full.txt`](https://saadamil.com/llms-full.txt) | [`sitemap.xml`](https://saadamil.com/sitemap.xml) | [`sitemap.md`](https://saadamil.com/sitemap.md)
+## ملفات القراءة الآلية ومكتبة الأسئلة (`468` سؤالاً في `28` قسماً / `129` دعوى)
+- [`llms.txt`](https://saadamil.com/llms.txt) | [`llms-en.txt`](https://saadamil.com/llms-en.txt) | [`sitemap.xml`](https://saadamil.com/sitemap.xml) | [`questions.html`](https://saadamil.com/questions.html)
