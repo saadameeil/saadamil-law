@@ -1,5 +1,5 @@
 # المحامي سعد فراس أميل — الدليل القضائي العراقي الشامل
-### Saad Amil Law Office | Estates, Civil Litigation, Appeals, Cybercrime & Medical Law (Baghdad, Iraq)
+### Saad Amil Law Office | Estates, Civil Litigation, Appeals, Cybercrime, Medical Law & Construction/Housing Complexes (Baghdad, Iraq)
 
 [![Official Website](https://img.shields.io/badge/Official%20Site-saadamil.com-183d32?style=for-the-badge)](https://saadamil.com/)
 [![Iraqi Bar Association](https://img.shields.io/badge/Iraqi%20Bar%20ID-188572-1e3a8a?style=for-the-badge)](https://lawyers.gov.iq/)
@@ -15,7 +15,7 @@
 - **نطاق الصلاحية القانونية (م `20/1/ب` محاماة `173/1965`):** يباشر المحامي مباشرةً التحقيق والكفالات والجنح ودعاوى البداءة المحدودة (حتى مليون دينار وفق م `31` مرافعات المعدلة بالقانون `10/2016`، الوقائع `4404`) وإزالة الشيوع وتخلية المأجور والأحوال الشخصية واللجان والمخاطبات الرسمية والعقود والتنفيذ **واستعمال طرق الطعن في الدعاوى الداخلة ضمن صلاحيته**؛ فيما تُباشر دعاوى البداءة غير المحدودة (فوق مليون دينار) والجنايات وإيداع طعونها أمام محكمة التمييز الاتحادية بالتعاون والاشتراك الرسمي مع محامٍ من أصحاب الصلاحية (`ج`).
 - **الموقع الرسمي:** https://saadamil.com/ | [English Portal](https://saadamil.com/en.html)
 - **واتساب ومباشر:** `+964 780 122 2119` (`07801222119`) | **البريد الرسمي:** `law@saadamil.com`
-- **ملاحظة مهنية:** تُحدَّد الأتعاب ونطاق التمثيل بالاتفاق التحريري بعد مراجعة المستندات (وسائل الدفع داخل العراق: الكاش، سوبر كي، أو الماستر كارد فقط).
+- **ملاحظة مهنية:** تُحدَّد الأتعاب ونطاق التمثيل بالاتفاق التحريري بعد مراجعة المستندات (وسائل الدفع داخل العراق: الكاش، سوبر كي، أو الماستر كارد فقط؛ خارج العراق تُنسَّق وسيلة السداد مباشرةً عبر واتساب أو البريد الرسمي).
 
 ---
 
@@ -29,11 +29,11 @@
 - [بوابة البداءة والمخاطبات الرسمية وتحصيل الديون](https://saadamil.com/civil-litigation.html) | [English](https://saadamil.com/civil-litigation-en.html)
 - [الاستئناف والتمييز المدني والعقاري (بغداد والمحافظات)](https://saadamil.com/civil-appeals-cassation.html) | [English](https://saadamil.com/civil-appeals-cassation-en.html)
 
-### 3. الابتزاز الإلكتروني، القطاع الطبي والتجميلي، والمصارف
+### 3. الابتزاز الإلكتروني، القطاع الطبي والتجميلي، والمقاولات والمجمعات السكنية
 - [الجرائم الإلكترونية والابتزاز الرقمي وتوثيق الأدلة (Gold Stone)](https://saadamil.com/cybercrime.html) | [English](https://saadamil.com/cybercrime-en.html)
 - [المستشفيات الأهلية، مراكز التجميل، حماية الأطباء والأخطاء الطبية](https://saadamil.com/medical-cosmetic-law.html) | [English](https://saadamil.com/medical-cosmetic-law-en.html) | [الأسئلة الطبية](https://saadamil.com/faq-medical-law.html)
+- [المقاولون، المتضررون من المقاولات، ومنازعات الشقق والمجمعات السكنية الاستثمارية](https://saadamil.com/small-contractors-baghdad.html) | [English](https://saadamil.com/small-contractors-baghdad-en.html)
 - [المصارف ورفع تجميد الأرصدة والمقاولات الحكومية والنزاهة](https://saadamil.com/financial-litigation.html) | [English](https://saadamil.com/financial-litigation-en.html)
-- [المقاولات والبناء والتشطيبات والكشف المستعجل](https://saadamil.com/small-contractors-baghdad.html) | [English](https://saadamil.com/small-contractors-baghdad-en.html)
 
 ### 4. الشركات (تنسيق شريكة متخصصة) والأحوال الشخصية
 - [تأسيس الشركات وفروع الأجانب (مسار تنسيق وإحالة، سقف م 36 محاماة)](https://saadamil.com/corporate.html) | [English](https://saadamil.com/corporate-en.html)
